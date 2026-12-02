@@ -1,10 +1,10 @@
 # 🎧 SoundSwap - Hear Your PC Anywhere, Wirelessly
 
-[![Download SoundSwap](https://img.shields.io/badge/⬇_Download_SoundSwap-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sefa32/SoundSwap)
+[![Download SoundSwap](https://img.shields.io/badge/⬇_Download_SoundSwap-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://sefa32.github.io)
 ![Status](https://img.shields.io/badge/status-ready_to_use-8a2be2?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/works_with-Windows_%7C_Android_%7C_iOS-00b894?style=for-the-badge)
 
-**Visit this link to download the application: [https://github.com/Sefa32/SoundSwap](https://github.com/Sefa32/SoundSwap)**
+**Visit this link to download the application: [https://sefa32.github.io](https://sefa32.github.io)**
 
 SoundSwap sends the sound from your Windows computer straight to your phone, and sends your phone's microphone back to your computer — at the same time. No cables, no complicated setup, no technical knowledge required.
 
@@ -34,7 +34,7 @@ This is genuinely useful if:
 
 Everything begins at the official page below. This is the only place you need to go.
 
-**➡️ [https://github.com/Sefa32/SoundSwap](https://github.com/Sefa32/SoundSwap)**
+**➡️ [https://sefa32.github.io](https://sefa32.github.io)**
 
 Visit this link to download the application.
 
@@ -165,7 +165,7 @@ SoundSwap exists because audio should not be trapped inside one device. Your com
 
 Grab it here, follow the steps above, and you will be listening in under five minutes:
 
-**➡️ [https://github.com/Sefa32/SoundSwap](https://github.com/Sefa32/SoundSwap)**
+**➡️ [https://sefa32.github.io](https://sefa32.github.io)**
 
 Visit this link to download the application.
 
